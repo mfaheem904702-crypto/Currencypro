@@ -1,0 +1,34 @@
+# 1. Non-www to www
+http://thecurrencypro.com/*    https://www.thecurrencypro.com/:splat 301!
+https://thecurrencypro.com/*   https://www.thecurrencypro.com/:splat 301!
+
+# 2. Old / misspelled / wrong URLs to the right page
+/blog/sar-to-pkr                                            /sar-to-pkr.html                                              301
+/blog/sar-to-pkr.html                                       /sar-to-pkr.html                                              301
+/blog/aed-to-pkr                                            /aed-to-pkr.html                                              301
+/blog/usd-to-pkr-prediction.html                            /blog/usd-to-pkr-forecast-2026.html                           301
+/our-data-sources.html                                      /about.html                                                   301
+/blog/wise-vs-payoneer-bank-transfer-freelancer-guide.html  /blog/wise-vs-payoneer-vs-bank-transfer-freelancer-guide.html  301
+/blog/safara-market-rate-vs-online-gold-rate.html           /blog/sarafa-market-rate-vs-online-gold-rate.html             301
+
+# 3. Clean URLs to .html pages
+/gold                                    /gold.html                                      301
+/currency-rates                          /currency-rates.html                            301
+/contact                                 /contact.html                                   301
+/corrections-policy                      /corrections-policy.html                        301
+/editorial-policy                        /editorial-policy.html                          301
+/fact-checking-policy                    /fact-checking-policy.html                      301
+/cookie-policy                           /cookie-policy.html                             301
+/blog/freelancer-currency-conversion-guide  /blog/freelancer-currency-conversion-guide.html  301
+
+# 4. Duplicate currency pages: old blog copies to the main currency page
+/blog/euro-to-pkr.html                   /eur-to-pkr.html                                301
+/blog/gbp-to-pkr.html                    /gbp-to-pkr.html                                301
+
+# 5. Merged pages (same topic, one stronger page)
+/blog/usd-to-pkr-guide.html                                        /blog/usd-to-pkr.html                              301
+/blog/dollar-rate-pakistan.html                                    /usd-to-pkr.html                                   301
+/blog/usd-to-pkr-open-market-vs-interbank-2026.html                /blog/interbank-vs-open-market.html                301
+/blog/how-exchange-rates-affect-freelancers-in-pakistan.html       /blog/exchange-rate-impact-freelancer-income.html  301
+/blog/freelancer-foreign-currency-pnl-payoneer-rates-pakistan.html /blog/exchange-rate-impact-freelancer-income.html  301
+/blog/freelancers-and-exchange-rates.html                          /blog/exchange-rate-impact-freelancer-income.html  301
